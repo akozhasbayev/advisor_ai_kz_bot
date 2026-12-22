@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:52:28.211907Z",
+  "generated_at": "2026-12-22T05:23:51.073343Z",
   "items": [
     {
       "id": "gdp",
@@ -88,7 +88,7 @@
       "label": "Рост обрабатывающей промышленности (г/г)",
       "value": "9.9%",
       "period": "Январь-ноябрь 2026",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
@@ -104,20 +104,20 @@
     {
       "id": "iok",
       "label": "ИОК",
-      "value": "18.32 трлн ₸",
-      "period": "Январь-октябрь 2026",
-      "published": "2026-12-21",
+      "value": "21.14 трлн ₸",
+      "period": "Январь-ноябрь 2026",
+      "published": "2026-12-22",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
       "source": "Бюро нацстатистики РК",
       "url": "https://stat.gov.kz/ru/industries/business-statistics/stat-invest/",
       "yoy": {
-        "value": 4.9,
+        "value": 3.9,
         "unit": "%",
-        "refPeriod": "январь-октябрь 2026 (в сопост. ценах)"
+        "refPeriod": "январь-ноябрь 2026 (в сопост. ценах)"
       },
-      "_raw_value_bln_tenge": 18321.4
+      "_raw_value_bln_tenge": 21142.2
     },
     {
       "id": "fdi",
@@ -156,20 +156,20 @@
     {
       "id": "copper",
       "label": "Медь (LME)",
-      "value": "$11 866",
-      "period": "Расчётная цена, 18.12.2026",
-      "published": "2026-12-18",
+      "value": "$11 961",
+      "period": "Расчётная цена, 21.12.2026",
+      "published": "2026-12-21",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
       "source": "LME (через westmetall.com)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
       "yoy": {
-        "value": 1.2,
+        "value": 0.2,
         "unit": "%",
-        "refPeriod": "18.12.2025 ($11 722)"
+        "refPeriod": "22.12.2025 ($11 940)"
       },
-      "_raw_value_usd": 11866.0
+      "_raw_value_usd": 11961.0
     },
     {
       "id": "deposits",
