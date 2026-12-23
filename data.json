@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:23:51.073343Z",
+  "generated_at": "2026-12-23T04:40:52.998062Z",
   "items": [
     {
       "id": "gdp",
@@ -88,7 +88,7 @@
       "label": "Рост обрабатывающей промышленности (г/г)",
       "value": "9.9%",
       "period": "Январь-ноябрь 2026",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
@@ -106,7 +106,7 @@
       "label": "ИОК",
       "value": "21.14 трлн ₸",
       "period": "Январь-ноябрь 2026",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
@@ -156,20 +156,20 @@
     {
       "id": "copper",
       "label": "Медь (LME)",
-      "value": "$11 961",
-      "period": "Расчётная цена, 21.12.2026",
-      "published": "2026-12-21",
+      "value": "$11 858",
+      "period": "Расчётная цена, 22.12.2026",
+      "published": "2026-12-22",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
       "source": "LME (через westmetall.com)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
       "yoy": {
-        "value": 0.2,
+        "value": -0.7,
         "unit": "%",
         "refPeriod": "22.12.2025 ($11 940)"
       },
-      "_raw_value_usd": 11961.0
+      "_raw_value_usd": 11858.0
     },
     {
       "id": "deposits",
