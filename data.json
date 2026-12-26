@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:28:52.175341Z",
+  "generated_at": "2026-12-26T04:27:11.150830Z",
   "items": [
     {
       "id": "gdp",
@@ -88,7 +88,7 @@
       "label": "Рост обрабатывающей промышленности (г/г)",
       "value": "9.9%",
       "period": "Январь-ноябрь 2026",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
@@ -106,7 +106,7 @@
       "label": "ИОК",
       "value": "21.14 трлн ₸",
       "period": "Январь-ноябрь 2026",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "nextUpdate": null,
       "approx": false,
       "noNextUpdate": true,
